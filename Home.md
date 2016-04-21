@@ -19,7 +19,15 @@ Karkea Käyttötapauskaavio.
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
 
-## 7. Aikataulu
+## 7. Projektisuunnitelma
+
+### 7.1 Työnjako
+Teen harjoitustyön yksin.
+
+### 7.2 Vastuut
+PHP, MySQL, HTML ja suunnittelu.
+
+### 7.3 Aikataulu
 
 | VKO | Aika | Tehtävä |
 |:----:|:----:|:----:|
