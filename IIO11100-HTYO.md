@@ -2,6 +2,7 @@
 
 ## 1. Käyttötarkoitus
 Käytettävyydeltään yksinkertainen verkkokauppa, jonka avulla käyttäjät voivat selata ja tilata "kuvitteellisia" tuotteita, kuten tyypillisesti verkkokaupoissa. Sovelluksen käyttö edellyttää rekisteröitymistä koska sovellukseen täytyy kirjautua. Sovelluksen ideana on olla sopiva mahdollisimman moneen erilaiseen käyttötarkoitukseen. Tarkoituksena oli ottaa mahdollisimman vähän kantaa siihen, millaista tietoa tietokantoihin tallennetaan.
+Demo: http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/login.php.
 
 ## 2. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
