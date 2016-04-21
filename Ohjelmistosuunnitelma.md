@@ -40,8 +40,8 @@ PHP, MySQL, HTML, CSS ja suunnittelu.
 | VKO | Aika | Tehtävä |
 |:----:|:----:|:----:|
 | 13 | 5 h | Suunnitelma |
-| 14 | 15 h | Tietokannat |
-| 15 | 15 h | Tietokannat, logiikka ja käyttöliittymä |
+| 14 | 10 h | Tietokannat |
+| 15 | 20 h | Tietokannat, logiikka ja käyttöliittymä |
 | 16 | 25 h | Logiikka ja käyttöliittymä |
 
 ## 8. Tietokannat
