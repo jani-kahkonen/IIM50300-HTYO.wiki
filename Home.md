@@ -1,7 +1,7 @@
 # IIM50300-HTYO
 
 ## 1. Käyttötarkoitus
-Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaan (esim. Verkkokauppojen tiedonsyöttö tai varastointi). Sovelluksen ideana on olla sopiva mahdollisimman moneen erilaiseen käyttötarkoitukseen. Tarkoituksena on ottaa mahdollisimman vähän kantaa siihen, millaista tietoa syötetään.
+Käytettävyydeltään yksinkertainen verkkokauppa, jonka avulla käyttäjät voivat selata ja tilata "kuvitteellisia" tuotteita, kuten tyypillisesti verkkokaupoissa. Sovelluksen käyttö edellyttää rekisteröitymistä koska sovellukseen täytyy kirjautua. Sovelluksen ideana on olla sopiva mahdollisimman moneen erilaiseen käyttötarkoitukseen. Tarkoituksena oli ottaa mahdollisimman vähän kantaa siihen, millaista tietoa tietokantoihin tallennetaan.
 
 ## 2. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
