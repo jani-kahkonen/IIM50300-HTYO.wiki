@@ -5,6 +5,8 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 
 ## 2. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/login-view.PNG)
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/account-view.PNG)
 
 ## 3. Käyttötapauskaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/UseCase.png)
