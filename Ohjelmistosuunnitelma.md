@@ -16,12 +16,12 @@ Karkea sovelluksen käyttötapauskaavio. Tehty suunnittelu vaiheessa, joten ei p
 ## 4. Käsitemalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/domainModel.png)
 
-Käsitemallissa kuvattu sovelluksen keskeisimmät toiminnallisuudet ja käsitteiden väliset suhteet.
+Käsitemallissa on kuvattu sovelluksen keskeisimmät toiminnallisuudet ja käsitteiden väliset suhteet.
 
 ## 5. Luokkamalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/classDiagram.png)
 
-Luokkamallit sovelluksen luokista sekä metodit ja propertyt.
+Luokkamallit sovelluksen kaikista luokista sekä niiden metodit ja propertyt.
 
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
@@ -52,4 +52,4 @@ Taulujen luonti sekä tiedon lisääminen: http://student.labranet.jamk.fi/~H957
 ## 9. Arkkitehtuuri
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/architecture.png)
 
-Sovelluksessa pyritty 3-kerros arkkitehtuurin näköiseen rakenteeseen.
+Sovelluksessa pyritty 3-kerros arkkitehtuurin tyyppiseen rakenteeseen.
