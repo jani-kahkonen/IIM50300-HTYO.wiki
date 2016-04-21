@@ -5,9 +5,11 @@ Käytettävyydeltään yksinkertainen verkkokauppa, jonka avulla käyttäjät vo
 
 ## 2. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
+Ensimmäinen luonnos käyttöliittymästä.
 
 ## 3. Käyttötapauskaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/UseCase.png)
+Karkea Käyttötapauskaavio.
 
 ## 4. Käsitemallit
 
