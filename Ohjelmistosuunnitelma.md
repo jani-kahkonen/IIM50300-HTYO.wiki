@@ -26,8 +26,7 @@ Luokkamallit sovelluksen luokista sekä metodit ja propertyt.
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
 
-Sekvenssikaavio rekisteröitymisestä ja kirjautumisesta.
-
+Sekvenssikaaviossa kuvattu sovellukseen rekisteröityminen ja kirjautuminen sekä tarvittavat käyttäjätilin olemassa olon tarkistukset. (isAccountExist)
 ## 7. Projektisuunnitelma
 
 ### 7.1 Työnjako
