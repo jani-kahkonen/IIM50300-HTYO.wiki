@@ -28,7 +28,7 @@ Sekvenssikaavio rekisteröitymisestä ja kirjautumisesta.
 Yksin.
 
 ### 7.2 Vastuut
-PHP, MySQL, HTML ja suunnittelu.
+PHP, MySQL, HTML, CSS ja suunnittelu.
 
 ### 7.3 Aikataulu
 
