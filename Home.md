@@ -19,6 +19,7 @@ Karkea Käyttötapauskaavio.
 
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
+Sekvenssikaavio rekisteröitymisestä ja kirjautumisesta.
 
 ## 7. Projektisuunnitelma
 
