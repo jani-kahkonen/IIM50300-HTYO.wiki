@@ -11,10 +11,10 @@ Ensimmäinen luonnos käyttöliittymästä.
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/UseCase.png)
 Karkea Käyttötapauskaavio.
 
-## 4. Käsitemallit
+## 4. Käsitemalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/domainModel.png)
 
-## 5. Luokkamallit
+## 5. Luokkamalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/classDiagram.png)
 Luokkamallit sovelluksen luokista.
 
