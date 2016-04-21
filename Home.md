@@ -42,3 +42,4 @@ PHP, MySQL, HTML ja suunnittelu.
 
 ## 9. Kokonaisarkkitehtuuri
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/architecture.png)
+Pyritty 3-kerros arkkitehtuuriin.
