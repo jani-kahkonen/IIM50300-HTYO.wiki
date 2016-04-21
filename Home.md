@@ -41,3 +41,4 @@ PHP, MySQL, HTML ja suunnittelu.
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/er-model.png)
 
 ## 9. Kokonaisarkkitehtuuri
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/architecture.png)
