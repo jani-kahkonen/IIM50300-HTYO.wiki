@@ -24,7 +24,7 @@ Sekvenssikaavio rekisteröitymisestä ja kirjautumisesta.
 ## 7. Projektisuunnitelma
 
 ### 7.1 Työnjako
-Teen harjoitustyön yksin.
+Yksin.
 
 ### 7.2 Vastuut
 PHP, MySQL, HTML ja suunnittelu.
