@@ -16,7 +16,7 @@ Karkea sovelluksen käyttötapauskaavio. Tehty suunnittelu vaiheessa, joten ei p
 ## 4. Käsitemalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/domainModel.png)
 
-Käsitemallissa on kuvattu sovelluksen keskeisimmät toiminnallisuudet ja käsitteiden väliset suhteet.
+Käsitemallissa on kuvattu sovelluksen keskeisimmät toiminnallisuudet ja käsitteiden väliset riippuvuudet.
 
 ## 5. Luokkamalli
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/classDiagram.png)
