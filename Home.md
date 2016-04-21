@@ -35,8 +35,8 @@ PHP, MySQL, HTML ja suunnittelu.
 |:----:|:----:|:----:|
 | 13 | 5 h | Suunnitelma |
 | 14 | 15 h | Tietokannat |
-| 15 | 20 h | Sovelluslogiikka ja käyttöliittymä |
-| 16 | 25 h | Sovelluslogiikka ja käyttöliittymä |
+| 15 | 15 h | Tietokannat, logiikka ja käyttöliittymä |
+| 16 | 25 h | Logiikka ja käyttöliittymä |
 
 ## 8. Tietokannat
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/er-model.png)
