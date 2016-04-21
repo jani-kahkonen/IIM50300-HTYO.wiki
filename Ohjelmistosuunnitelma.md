@@ -41,6 +41,7 @@ PHP, MySQL, HTML, CSS ja suunnittelu.
 
 ## 8. Tietokannat
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/er-model.png)
+Taulujen luonti sekä tiedon lisääminen: http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/tables.sql
 
 ## 9. Arkkitehtuuri
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/architecture.png)
