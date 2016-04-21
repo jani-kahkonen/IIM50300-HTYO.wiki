@@ -24,7 +24,7 @@ Käsitemallissa on kuvattu sovelluksen keskeisimmät toiminnallisuudet ja käsit
 Luokkamallit sovelluksen kaikista luokista sekä niiden metodit ja propertyt.
 
 ## 6. Sekvenssikaavio
-![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequence.png)
 
 Sekvenssikaaviossa kuvattu sovellukseen rekisteröityminen ja kirjautuminen sekä tarvittavat käyttäjätilin olemassaolon tarkistukset. (isAccountExist)
 ## 7. Projektisuunnitelma
