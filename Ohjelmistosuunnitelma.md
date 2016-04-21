@@ -5,10 +5,12 @@ Käytettävyydeltään yksinkertainen verkkokauppa, jonka avulla käyttäjät vo
 
 ## 2. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
+
 Ensimmäinen luonnos käyttöliittymästä.
 
 ## 3. Käyttötapauskaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/UseCase.png)
+
 Karkea Käyttötapauskaavio.
 
 ## 4. Käsitemalli
@@ -20,6 +22,7 @@ Luokkamallit sovelluksen luokista.
 
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
+
 Sekvenssikaavio rekisteröitymisestä ja kirjautumisesta.
 
 ## 7. Projektisuunnitelma
@@ -41,6 +44,7 @@ PHP, MySQL, HTML, CSS ja suunnittelu.
 
 ## 8. Tietokannat
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/er-model.png)
+
 Taulujen luonti sekä tiedon lisääminen: http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/tables.sql
 
 ## 9. Arkkitehtuuri
