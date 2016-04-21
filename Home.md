@@ -14,6 +14,7 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 ## 4. Käsitemallit
 
 ## 5. Luokkamallit
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/class.png)
 
 ## 6. Sekvenssikaavio
 
@@ -27,5 +28,6 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 | 16 | 25 h | Sovelluslogiikka ja käyttöliittymä |
 
 ## 8. Tietokannat
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/er-model.png)
 
 ## 9. Kokonaisarkkitehtuuri
