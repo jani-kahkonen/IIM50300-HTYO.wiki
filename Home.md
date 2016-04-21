@@ -15,7 +15,7 @@ Karkea Käyttötapauskaavio.
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/domainModel.png)
 
 ## 5. Luokkamallit
-![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/class.png)
+![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/classDiagram.png)
 
 ## 6. Sekvenssikaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIM50300-HTYO/documents/sequenceDiagram.png)
